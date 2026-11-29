@@ -85,7 +85,35 @@
 
             <h2>all your firmware are belong to us</h2>
 
-            <p>once i was back from emf, i cracked her open.</p>
+            <p>time to crack her open</p>
+
+            <div class="flex content">
+                <img class="half" src="https://img.birb.cc/pqT8oNEP.jpeg">
+                <img class="half" src="https://img.birb.cc/r86wLqzq.jpeg">
+            </div>
+
+            <p>the first thing i noticed is the lovely JTAG pads at the bottom, probably used to flash and debug the thing at the factory. the plastic
+                housing even has holes to make JTAG accessible through the battery compartment without ANY disassembly! we'll probe these later
+                to see if the there's any debug access.
+                <br>
+                <br>
+                next is the big metal shield at the top, with the firmware binary filename printed on a little sticker. the shield is soldered on
+                and i'm not feeling very soldery, so side snips it is. underneath we have the DECT SOC as well as the flash chip containing the
+                ROM. if JTAG is locked down, we can dump, modify, and upload the firmware directly to the flash!
+                <br>
+                <br>
+                before we get on to dumping the thing, there are a few interesting things to note:
+            </p>
+
+            <ul>
+                <li>the <a href="https://www.synaptics.com/products/wireless/ule-dcx81">DCX81ACPCFAE4FNC</a> chipset is produced by Synaptics
+                    exclusively for DECT-based products</li>
+                <br>
+                <li>this SOC is the same one used in the BT Smart Hub 2 for DECT</li>
+                <br>
+                <li>the motherboard is model X63, but the firmware and plastic housing are model X65. X63 seems to be an otherwise identical handset
+                    WITHOUT alexa, sporting a "block caller" button instead</li>
+            </ul>
 
             <h2>alexa... is a phone call?</h2>
 
